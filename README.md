@@ -5,7 +5,7 @@ Email Me 👉 ✉️ **jhasonal9142@gmail.com** For Collaboration/Project or Any
 
 - 🔭 **I’m currently working on:** EyetoLense is a simple platform that helps people easily find professional photographers and videographers in their city or state.
 It connects users with nearby creative experts for events, personal, and professional needs.
-- 🌱 **I’m currently learning:** React js,Next js,Node js,Express js,MongoDB
+- 🌱 **I’m currently learning:**  App Development(Flutter),
 - 👯 **I’m looking to collaborate on:** EyetoLense
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** jhasonal9142@gmail.com
